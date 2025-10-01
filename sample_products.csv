@@ -1,0 +1,11 @@
+id,name,description,category,price,stock_quantity,image_url,rating,review_count
+1,"iPhone 14 Pro","Смартфон Apple с камерой 48 МП","Смартфоны",999.99,50,"https://example.com/iphone14.jpg",4.8,125
+2,"Samsung Galaxy S23","Android смартфон с экраном 120 Гц","Смартфоны",849.99,75,"https://example.com/galaxyS23.jpg",4.6,89
+3,"MacBook Pro 16","Ноутбук Apple с процессором M2","Ноутбуки",2399.99,25,"https://example.com/macbook16.jpg",4.9,67
+4,"Dell XPS 13","Ультрабук с безрамочным экраном","Ноутбуки",1299.99,40,"https://example.com/dellxps13.jpg",4.5,42
+5,"Sony WH-1000XM4","Беспроводные наушники с шумоподавлением","Наушники",349.99,100,"https://example.com/sonyxm4.jpg",4.7,156
+6,"AirPods Pro","Беспроводные наушники Apple","Наушники",249.99,80,"https://example.com/airpodspro.jpg",4.6,203
+7,"iPad Air","Планшет Apple с чипом M1","Планшеты",749.99,35,"https://example.com/ipadair.jpg",4.7,78
+8,"Samsung Galaxy Tab S8","Android планшет с S-Pen","Планшеты",699.99,45,"https://example.com/tabs8.jpg",4.4,34
+9,"Apple Watch Series 8","Умные часы с функцией ECG","Умные часы",399.99,60,"https://example.com/watch8.jpg",4.5,91
+10,"PlayStation 5","Игровая консоль нового поколения","Игровые консоли",499.99,30,"https://example.com/ps5.jpg",4.8,145
